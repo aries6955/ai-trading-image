@@ -31,6 +31,6 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/aries6955/ai-trading-strategy-agents:latest
+          tags: ghcr.io/aries6955/ai-trading-image:latest
           cache-from: type=gha
           cache-to: type=gha,mode=max
